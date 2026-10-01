@@ -1,0 +1,328 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Estilo general de toda la página */
+body {
+    font-family: Arial, serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* Encabezado principal */
+header {
+    background-color: #4fa89b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+
+/* Contenedor principal */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+
+/* Cada sección será una tarjeta */
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(112, 17, 17, 0.08);
+}
+
+
+/* Títulos de las secciones */
+section h2 {
+    color: #4fa89b;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+
+/* Imagen de la mascota */
+article img {
+    width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+
+/* Nombre de la mascota */
+article h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+
+/* Separación entre datos */
+article p,
+section p {
+    margin-bottom: 8px;
+}
+
+
+/* Historial */
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: #f4f7f6;
+
+    padding: 15px;
+    margin-bottom: 12px;
+
+    border-radius: 8px;
+    border-left: 4px solid #4fa89b;
+}
+
+
+/* Pie de página */
+footer {
+    text-align: center;
+
+    background-color: #333;
+    color: white;
+
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    article img {
+        width: 140px;
+        height: 140px;
+    }
+
+}
+
+
+/* =========================
+   PANEL DE LA CLÍNICA
+========================= */
+
+.header-clinica {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+}
+
+
+/* Buscador */
+
+.buscador {
+    display: flex;
+    gap: 10px;
+}
+
+.buscador input {
+    flex: 1;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+
+/* Botones */
+
+button {
+    background-color: #4fa89b;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 18px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3f8e83;
+}
+
+
+/* Botones de acciones */
+
+.acciones {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+    flex-wrap: wrap;
+}
+
+
+/* Estado de la mascota */
+
+.activa {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+
+/* Atención veterinaria */
+
+.atencion {
+    background-color: #f4f7f6;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+
+    border-left: 4px solid #4fa89b;
+}
+
+.atencion-encabezado {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+.atencion p {
+    margin-bottom: 8px;
+}
+
+
+/* Botón menos importante */
+
+.boton-secundario {
+    background-color: white;
+
+    color: #4fa89b;
+
+    border: 1px solid #4fa89b;
+
+    margin-top: 10px;
+}
+
+.boton-secundario:hover {
+    background-color: #e2f3f0;
+}
+
+
+/* Celulares */
+
+@media (max-width: 600px) {
+
+    .header-clinica {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 10px;
+    }
+
+    .buscador {
+        flex-direction: column;
+    }
+
+    .acciones {
+        flex-direction: column;
+    }
+
+    .acciones button {
+        width: 100%;
+    }
+
+    .atencion-encabezado {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+}
+
+
+/* =========================
+   LISTADO DE MASCOTAS
+========================= */
+
+.lista-mascotas {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+}
+
+.tarjeta-mascota {
+    background-color: #f4f7f6;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #e2e2e2;
+}
+
+.tarjeta-mascota h3 {
+    color: #4fa89b;
+
+    font-size: 24px;
+
+    margin-bottom: 12px;
+}
+
+.tarjeta-mascota p {
+    margin-bottom: 8px;
+}
+
+.tarjeta-mascota button {
+    margin-top: 15px;
+}

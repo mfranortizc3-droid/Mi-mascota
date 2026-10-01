@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Mascota - Clínica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-clinica">
+        <div>
+            <h1> Mi Mascota</h1>
+            <p>Panel de clínica veterinaria</p>
+        </div>
+
+        <div>
+            <span>Usuario: Francisca-Recepción</span>
+        </div>
+    </header>
+    <main>
+        <section>
+            <div class="titulo-seccion">
+                <h2>Buscar mascota</h2>
+            </div>
+            <div class="buscador">
+                <input
+                    type="text"
+                    placeholder="Nombre de mascota o dueño"
+                >
+                <button>
+                    Buscar
+                </button>
+            </div>
+        </section>
+        <section>
+
+            <div class="titulo-seccion">
+                <h2>Mascotas registradas</h2>
+            </div>
+        
+<div id="lista-mascota" class="lista-mascotas">
+            </div>
+        
+</section>
+        
+        </section>
+        <section>
+            <div class="titulo-seccion">
+                <h2 id="nombre-ficha"> </h2>
+                <span class="estado activa">
+                    Activa
+                </span>
+            </div>
+            <div class="mascota-info">
+                <div class="mascota-foto">
+                    <img
+                        src="imagenes/jake.png" width="300" height="400"
+                        alt="Fotografía de Mascota"
+                    >
+                </div>
+                <div class="mascota-datos">
+                    <div class="datos-grid">    
+                        <div class="dato">
+                            <span class="dato-titulo">Nombre:</span>
+                            <span id="nombre"> </span>
+                        </div>
+                        <div class="dato">
+                            <span class="dato-titulo">Especie:</span>
+                            <span id="especie"> </span>
+                        </div>
+                        <div class="dato">
+                            <span class="dato-titulo">Raza:</span>
+                            <span id="raza"> </span>
+                        </div>
+                        <div class="dato">
+                            <span class="dato-titulo">Sexo:</span>
+                            <span id="sexo"> </span>
+                        </div>
+                        <div class="dato">
+                            <span class="dato-titulo">Edad:</span>
+                            <span id="edad"> </span>
+                        </div>
+                        <div class="dato">
+                            <span class="dato-titulo">Peso:</span>
+                            <span id="peso"> </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="acciones">
+                <button>
+                    Editar mascota
+                </button>
+
+                <button>
+                    Registrar atención
+                </button>
+
+                <button>
+                    Registrar vacuna
+                </button>
+            </div>
+
+        </section>
+
+      <section>
+
+    <h2>Datos del dueño</h2>
+
+    <div class="datos-grid">
+
+        <div class="dato">
+            <span class="dato-titulo">Nombre</span>
+            <span id="dueño-nombre"></span>
+        </div>
+
+        <div class="dato">
+            <span class="dato-titulo">Teléfono</span>
+            <span id="dueño-telefono"></span>
+        </div>
+
+        <div class="dato">
+            <span class="dato-titulo">Correo</span>
+            <span id="dueño-correo"></span>
+        </div>
+
+    </div>
+
+</section>
+
+        <section>
+
+            <h2>Historial de atenciones</h2>
+            <div id="historial-atenciones">
+
+            </div>
+        </section>    
+
+    </main>
+    <footer>
+        <p>
+            Mi Mascota - Sistema Veterinario
+        </p>
+
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

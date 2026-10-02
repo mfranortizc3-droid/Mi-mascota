@@ -26,6 +26,7 @@
             <div class="buscador">
                 <input
                     type="text"
+                    id="buscador-input"
                     placeholder="Nombre de mascota o dueño"
                 >
                 <button>
@@ -93,13 +94,59 @@
                     Editar mascota
                 </button>
 
-                <button>
+                <button id="btn-nueva-atencion" onclick="toggleFormularioAtencion()">
                     Registrar atención
                 </button>
 
-                <button>
+                <button id="btn-nueva-vacuna" onclick="toggleFormularioVacuna()">
                     Registrar vacuna
                 </button>
+            </div>
+
+            <div id="formulario-atencion" style="display: none; margin-top: 20px;">
+                <h3>Nueva atención</h3>
+                <div class="form-grupo">
+                    <label for="nueva-fecha">Fecha</label>
+                    <input type="date" id="nueva-fecha">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-veterinario">Veterinario</label>
+                    <input type="text" id="nueva-veterinario" placeholder="Nombre del veterinario">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-motivo">Motivo</label>
+                    <input type="text" id="nueva-motivo" placeholder="Motivo de la consulta">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-diagnostico">Diagnóstico</label>
+                    <input type="text" id="nueva-diagnostico" placeholder="Diagnóstico">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-indicaciones">Indicaciones</label>
+                    <textarea id="nueva-indicaciones" placeholder="Indicaciones del veterinario" rows="3"></textarea>
+                </div>
+                <button onclick="guardarNuevaAtencion()">Guardar atención</button>
+            </div>
+
+            <div id="formulario-vacuna" style="display: none; margin-top: 20px;">
+                <h3>Nueva vacuna</h3>
+                <div class="form-grupo">
+                    <label for="nueva-vacuna-nombre">Nombre de la vacuna</label>
+                    <input type="text" id="nueva-vacuna-nombre" placeholder="Ej: Antirrábica">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-vacuna-fecha">Fecha de aplicación</label>
+                    <input type="date" id="nueva-vacuna-fecha">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-vacuna-proxima">Próxima dosis</label>
+                    <input type="date" id="nueva-vacuna-proxima">
+                </div>
+                <div class="form-grupo">
+                    <label for="nueva-vacuna-veterinario">Veterinario</label>
+                    <input type="text" id="nueva-vacuna-veterinario" placeholder="Nombre del veterinario">
+                </div>
+                <button onclick="guardarNuevaVacuna()">Guardar vacuna</button>
             </div>
 
         </section>
@@ -135,7 +182,15 @@
             <div id="historial-atenciones">
 
             </div>
-        </section>    
+        </section>
+
+        <section>
+
+            <h2>Vacunas</h2>
+            <div id="historial-vacunas">
+
+            </div>
+        </section>
 
     </main>
     <footer>

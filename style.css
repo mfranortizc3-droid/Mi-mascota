@@ -326,3 +326,124 @@ button:hover {
 .tarjeta-mascota button {
     margin-top: 15px;
 }
+
+
+/* =========================
+   LOGIN
+========================= */
+
+.login-container {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.login-container h2 {
+    color: #4fa89b;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.form-grupo {
+    margin-bottom: 20px;
+}
+
+.form-grupo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-grupo input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4fa89b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-container button:hover {
+    background-color: #3f8e83;
+}
+
+.mensaje-error {
+    color: #dc3545;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   FORMULARIO DE NUEVA ATENCIÓN
+========================= */
+
+#formulario-atencion {
+    background-color: #f4f7f6;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#formulario-atencion h3 {
+    color: #4fa89b;
+    margin-bottom: 15px;
+}
+
+#formulario-atencion .form-grupo {
+    margin-bottom: 15px;
+}
+
+#formulario-atencion label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+#formulario-atencion input,
+#formulario-atencion textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+#formulario-atencion textarea {
+    resize: vertical;
+}
+
+#formulario-atencion button {
+    background-color: #4fa89b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#formulario-atencion button:hover {
+    background-color: #3f8e83;
+}
